@@ -1,0 +1,8 @@
+version: 2.8.3
+files:
+  - url: https://github.com/horus254-svg/veekposactualizacion/releases/download/v2.8.3/VeekPOS-Setup-2.8.3.exe
+    sha512: h7qiUgLOGY8IfqhQ5HD+kRUSr0xZklrnjWr3crk6oLC10mBClo6HrHc0qlK3lKSN9V694thc/U9oXUZ5fjtxZg==
+    size: 90089340
+path: https://github.com/horus254-svg/veekposactualizacion/releases/download/v2.8.3/VeekPOS-Setup-2.8.3.exe
+sha512: h7qiUgLOGY8IfqhQ5HD+kRUSr0xZklrnjWr3crk6oLC10mBClo6HrHc0qlK3lKSN9V694thc/U9oXUZ5fjtxZg==
+releaseDate: '2026-12-02T02:04:44.920Z'
