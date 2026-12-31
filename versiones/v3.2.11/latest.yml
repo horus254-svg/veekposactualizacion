@@ -1,0 +1,8 @@
+version: 3.2.11
+files:
+  - url: https://github.com/horus254-svg/veekposactualizacion/releases/download/v3.2.11/VeekPOS-Setup-3.2.11.exe
+    sha512: RLJUV/3+GcD3FUkrI+z/CjIOJa3gXuwEIiJIUVOzx1lwOWzkfiorIGclY14ki6Ul60bRjWNMNXUHgBcodVnszg==
+    size: 90796046
+path: https://github.com/horus254-svg/veekposactualizacion/releases/download/v3.2.11/VeekPOS-Setup-3.2.11.exe
+sha512: RLJUV/3+GcD3FUkrI+z/CjIOJa3gXuwEIiJIUVOzx1lwOWzkfiorIGclY14ki6Ul60bRjWNMNXUHgBcodVnszg==
+releaseDate: '2026-12-31T12:11:36.055Z'
